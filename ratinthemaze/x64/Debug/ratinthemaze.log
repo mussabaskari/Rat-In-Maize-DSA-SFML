@@ -1,0 +1,10 @@
+﻿  main.cpp
+C:\Users\mussa\source\repos\ratinthemaze\ratinthemaze\main.cpp(102,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mussa\source\repos\ratinthemaze\ratinthemaze\main.cpp(102,36): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mussa\source\repos\ratinthemaze\ratinthemaze\main.cpp(112,64): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mussa\source\repos\ratinthemaze\ratinthemaze\main.cpp(112,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mussa\source\repos\ratinthemaze\ratinthemaze\main.cpp(119,65): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mussa\source\repos\ratinthemaze\ratinthemaze\main.cpp(119,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  ratinthemaze.cpp
+  Generating Code...
+  ratinthemaze.vcxproj -> C:\Users\mussa\source\repos\ratinthemaze\x64\Debug\ratinthemaze.exe

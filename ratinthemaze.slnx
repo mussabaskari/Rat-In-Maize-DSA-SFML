@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ratinthemaze/ratinthemaze.vcxproj" Id="7734c065-1f37-4d32-bad1-01e59ea47099" />
+</Solution>
